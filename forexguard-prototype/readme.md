@@ -1,4 +1,4 @@
-# ForexGuard Prototype — Minimal Submission
+# ForexGuard Prototype
 
 A lightweight real-time anomaly detection prototype for suspicious forex trader behavior.
 

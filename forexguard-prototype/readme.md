@@ -38,19 +38,19 @@ Example payload:
 }
 
 ## Design Choices
-Used Isolation Forest as unsupervised baseline
-Minimal behavioral features
-FastAPI for easy deployment/demo
-Real-time behavior simulated through per-event API scoring
+- Used Isolation Forest as unsupervised baseline
+- Minimal behavioral features
+- FastAPI for easy deployment/demo
+- Real-time behavior simulated through per-event API scoring
 
 ## Limitations
-No Kafka integration
-No deep learning model
-Synthetic data only
-Simplified anomaly explanations
+- No Kafka integration
+- No deep learning model
+- Synthetic data only
+- Simplified anomaly explanations
 
 ## Future Improvements
-Kafka/Redpanda streaming
-LSTM autoencoder
-SHAP explainability
-Docker deployment
+- Kafka/Redpanda streaming
+- LSTM autoencoder
+- SHAP explainability
+- Docker deployment
